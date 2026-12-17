@@ -1,18 +1,23 @@
 # DSA Journey
 
-This repository documents my journey through:
+This repository documents my my ongoing study and practice of data structures and algorithms in Python.
 
+## Learning ressources:
 - CSES DSA course
 - LeetCode problem solving
-- Potentially other stuff related
+- NeetCode Roadmap
 
-## Structure
+## Repository Structure
 
-- cses/ → problems/tasks from dsa course
-- leetcode/ → problems for general knowledge and interview
-- templates/ → reusable code
-- patterns/ → notes
+- cses/ → course exercises organized by week.
+- leetcode/ → practive problem organized by algorithmic pattern.
+- templates/ → Reusable algorithm implementations and utility functions.
+- patterns/ → Conceptual notes, problem-solving strategies, and lessons learned.
 
-## Goal
+## Objectives
 
-Solid algorithmic thinking and interview prep.
+- Strengthen my understanding of data structures and algorithms.
+- Improve algorithmic problem-solving skills
+- Practice time and space complexity analysis.
+- Develop reusable algorithm implementations.
+- Prepare for technical interviews.
