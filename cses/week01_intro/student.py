@@ -7,7 +7,7 @@ Key Idea:
 Validate format, then compute checksum using weighted sum
 and compare with check digit.
 
-Time: O(n)
+Time: O(1)
 """
 
 def check_number(number):
@@ -19,17 +19,19 @@ def check_number(number):
         return False
     
     
-    multiplier = [3,7,1,3,7,1,3,7]
+    multipliers = [3,7,1,3,7,1,3,7]
     total = 0
-    for digit, weight in zip(number[:-1], multiplier):
-        total += int(digit) * weight
+    for index in range(8):
+        total += multipliers[index] * int(number[index])
     return (10 - (total % 10)) % 10 == int(number[-1])
 
 if __name__ == "__main__":
-    print(check_number("012749138")) # False
-    print(check_number("012749139")) # True
-    print(check_number("013333337")) # True
-    print(check_number("012345678")) # False
-    print(check_number("012344550")) # True
-    print(check_number("1337")) # False
-    print(check_number("0127491390")) # False
+    assert check_number("012749138") == False
+    assert check_number("012749139") == True
+    assert check_number("013333337") == True
+    assert check_number("012345678") == False
+    assert check_number("012344550") == True
+    assert check_number("1337") == False
+    assert check_number("0127491390") == False
+
+    print("All tests passed.")

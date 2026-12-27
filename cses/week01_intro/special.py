@@ -4,15 +4,16 @@ Source: CSES
 Topic: Math / Number manipulation
 
 Key Idea:
-Split year into halves and test condition.
+Split year into halves by extracting first 2 digits (first half) and last 
+2 digits (second half). Then, test condition.
 
 Time: O(1)
 """
 
 def check_year(year):
-    first = year // 100 
-    second = year % 100
-    return (first + second) ** 2 == year
+    first_half = year // 100
+    second_half = year % 100
+    return (first_half + second_half) ** 2 == year
 
 if __name__ == "__main__":
     print(check_year(1995)) # False

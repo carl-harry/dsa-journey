@@ -1,6 +1,6 @@
 # DSA Journey
 
-This repository documents my my ongoing study and practice of data structures and algorithms in Python.
+This repository documents my ongoing study and practice of data structures and algorithms in Python.
 
 ## Learning ressources:
 - CSES DSA course
